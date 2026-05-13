@@ -1,5 +1,10 @@
 <?php
 
+ini_set('display_errors', 0);
+error_reporting(E_ALL);
+
+date_default_timezone_set('America/Mexico_City');
+
 require_once __DIR__ . '/vendor/autoload.php';
 
 use Dotenv\Dotenv;
@@ -19,9 +24,10 @@ try {
         ]
     );
 } catch (PDOException $e) {
-    die("Error de conexi贸n: " . $e->getMessage());
+    die("Error de conexión: " . $e->getMessage());
 }
 
+// 🔥 base dinámica (mejor que hardcode)
 if (!defined('BASE_URL')) {
-    define('BASE_URL', '/CursosVerano/public/');
+    define('BASE_URL', rtrim(dirname($_SERVER['SCRIPT_NAME']), '/') . '/');
 }

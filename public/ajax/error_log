@@ -1,0 +1,6 @@
+[06-May-2026 13:19:00 America/Mexico_City] PHP Warning:  Undefined array key "no_control" in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
+[06-May-2026 13:19:00 America/Mexico_City] PHP Warning:  foreach() argument must be of type array|object, null given in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
+[06-May-2026 13:36:04 America/Mexico_City] PHP Warning:  Undefined array key "no_control" in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
+[06-May-2026 13:36:04 America/Mexico_City] PHP Warning:  foreach() argument must be of type array|object, null given in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
+[06-May-2026 13:36:13 America/Mexico_City] PHP Warning:  Undefined array key "no_control" in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
+[06-May-2026 13:36:13 America/Mexico_City] PHP Warning:  foreach() argument must be of type array|object, null given in /home/deptrami/public_html/CursosVerano/public/ajax/guardar_solicitud.php on line 54
